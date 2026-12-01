@@ -51,8 +51,6 @@
     "@commitlint/config-conventional": "^21.2.4",
     "@eslint/js": "^10.0.1",
     "@nestjs/common": "^12.6.3",
-    "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/git": "^11.0.1",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.0.5",
     "class-transformer": "^0.5.1",

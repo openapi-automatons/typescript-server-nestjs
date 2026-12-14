@@ -30,10 +30,10 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.92":
-  version "1.2.92"
-  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.92.tgz#d785a9f505048ef49310f3c3ee728d0f309dd3e8"
-  integrity sha512-i5R2Gk1ja9xNxrxuHJs1DEvQTCW0ubiPLLAN4GoeJnBQWU9hCxUIheKFPy0PCnco4t3x6f3sBuE1GCyOS9TzHg==
+"@automatons/parser@^1.2.93":
+  version "1.2.93"
+  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.93.tgz#02949347ae167754f1220f8726081498c85586da"
+  integrity sha512-HdTf9lbqSNx7zMkwWBTd4F4K5j7KbMKCBLN5KF52X/0FYX/3nJRkrfLuf6jTZhuFcV9qBpVo6i1mGcJTxooFYw==
   dependencies:
     "@automatons/tools" "^2.2.62"
     change-case "^5.4.4"

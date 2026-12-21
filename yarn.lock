@@ -30,15 +30,15 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.98":
-  version "1.2.98"
-  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.98.tgz#129a749b12639fa354743325277b28dfb72e1f61"
-  integrity sha512-OaW8y8CcWBq8VX373PdoJq0V3GZGX7ZB9mrloshCrDzQqiltbWh3syf6LxOz0q34buYtp+KSoZ2pM3MJIBxwCw==
+"@automatons/parser@^1.2.101":
+  version "1.2.101"
+  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.101.tgz#193fdda7dfde880cecbba3e62bb91fc3fdd2052d"
+  integrity sha512-pSXMceQqCwcVyGBYblEXgmJhA/Bm9MjKqr9bmPiP6tJoAqJw0YoUXSIXjYQSBtW6rzddUIXqMPkOWbaIpz/tpg==
   dependencies:
-    "@automatons/tools" "^2.2.66"
+    "@automatons/tools" "^2.2.67"
     change-case "^5.4.4"
 
-"@automatons/tools@^2.2.66", "@automatons/tools@^2.2.67":
+"@automatons/tools@^2.2.67":
   version "2.2.72"
   resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.72.tgz#ca44605b1fb353626b01e3c13bc725f239b4e1f4"
   integrity sha512-ezf1JWug4ppTnhGoIR7wWLcz5/lvGlpJV2VexGLKGhmuWP1ERub0pmqjNwyuHGJos0ckH3gZIOF4pRWgalSAgw==
@@ -603,10 +603,10 @@
   resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-x64-gnu/-/lzma-linux-x64-gnu-1.5.1.tgz#e57d4306966078662038094fb38eb9146dc3aea9"
   integrity sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==
 
-"@nestjs/common@^12.6.3":
-  version "12.6.3"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.6.3.tgz#67c321d1ef6d82341770b7d5c942e9ff7a554967"
-  integrity sha512-JRVLUHcammshqrMzWBNRsGNkHUM6H7HG3dTlye60F67HogVJE3zKYs/6rtTljL68prerKqB0sinh6M9Ch8MyIQ==
+"@nestjs/common@^12.7.3":
+  version "12.7.3"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.3.tgz#41d532fe995bb46c708abd6e5fc29559ee0ad4f6"
+  integrity sha512-tCrm80KNTHXK06E9pbxdv3kK92+7JINoNvhWZKuxlo4aNeEARnWJGe2YjOdqvq8Ucq0h3PtaxZJX8wc9544Oqw==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"

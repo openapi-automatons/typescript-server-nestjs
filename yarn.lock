@@ -603,10 +603,10 @@
   resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-x64-gnu/-/lzma-linux-x64-gnu-1.5.1.tgz#e57d4306966078662038094fb38eb9146dc3aea9"
   integrity sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==
 
-"@nestjs/common@^12.7.3":
-  version "12.7.3"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.3.tgz#41d532fe995bb46c708abd6e5fc29559ee0ad4f6"
-  integrity sha512-tCrm80KNTHXK06E9pbxdv3kK92+7JINoNvhWZKuxlo4aNeEARnWJGe2YjOdqvq8Ucq0h3PtaxZJX8wc9544Oqw==
+"@nestjs/common@^12.7.4":
+  version "12.7.4"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.4.tgz#4583467198119df58ab167ced1cdd9b67517bc17"
+  integrity sha512-OFNqo1vixwomOt4TfQU2RPmBWsnduAQvokbe8iRc+FVQkY+GTdaM35aN10VqhkvdlM8TodLJdCCyCZ0Apa21/A==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"

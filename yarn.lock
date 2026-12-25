@@ -30,20 +30,20 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.103":
-  version "1.2.103"
-  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.103.tgz#6190945cbe347452a999e16c433b36f90d2298e7"
-  integrity sha512-5U1qXy2R7705u+2WdpiqZHFTBcdMpp0CUKO7ry+V4TXPjGHQyEDcohLfSgKbW8adDuldNUeDoJVfcZJz6wQHAg==
+"@automatons/parser@^1.2.105":
+  version "1.2.105"
+  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.105.tgz#7253417da5f55312787f12bd32365e29dbb237b8"
+  integrity sha512-URXakfzKfNwmuYdYe3SF03MrhQvLzFbRVjLpmtwUSONXhTFWCSkZQt9pMYAk2tiALm7WXVTm8WqEgH5j9+hV0g==
   dependencies:
-    "@automatons/tools" "^2.2.69"
+    "@automatons/tools" "^2.2.72"
     change-case "^5.4.4"
 
-"@automatons/tools@^2.2.67", "@automatons/tools@^2.2.69":
-  version "2.2.74"
-  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.74.tgz#5f6f7f2c81e3e277419c3d7e59a8fb876a6d98b3"
-  integrity sha512-BwrBuLImrO4+p8QtTCDrnYOYJzPSXDfVaXu3Mqoez99nxK8K7tjEQhyrkD+r5zaEqq03HH1nQSuCdyAn19W+Lw==
+"@automatons/tools@^2.2.67", "@automatons/tools@^2.2.72":
+  version "2.2.80"
+  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.80.tgz#0e1fca5ea0925bdcf9ebd96d6d95d05ddfca265c"
+  integrity sha512-Z/RsRgas+5fBJJL69xov6jgbSQi9Ic2qzfMbBdxtscRxY63O2yj5iCd6GnSjEpvClc+h5C36E2ILu0SDl7Tayw==
   dependencies:
-    js-yaml "^5.6.0"
+    js-yaml "^5.6.1"
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.26.2", "@babel/code-frame@^7.29.7":
   version "7.29.7"
@@ -3098,10 +3098,10 @@ js-yaml@^4.1.0:
   dependencies:
     argparse "^2.0.1"
 
-js-yaml@^5.6.0:
-  version "5.6.0"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.0.tgz#e17aa1605da9959a9e04b758a721eaeae2730c15"
-  integrity sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==
+js-yaml@^5.6.1:
+  version "5.6.1"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.1.tgz#9e6607e8d61fbcb0a4570a57972ec15cdf16d3ae"
+  integrity sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==
   dependencies:
     argparse "^3.0.3"
 

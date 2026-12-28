@@ -35,7 +35,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@automatons/parser": "^1.2.105",
+    "@automatons/parser": "^1.2.111",
     "@automatons/tools": "^2.2.67",
     "prettier": "^3.10.3",
     "ts-morph": "^29.1.0"
@@ -50,7 +50,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
     "@eslint/js": "^10.0.1",
-    "@nestjs/common": "^12.7.4",
+    "@nestjs/common": "^12.7.6",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "class-transformer": "^0.5.1",

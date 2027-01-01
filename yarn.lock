@@ -30,20 +30,20 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.111":
-  version "1.2.111"
-  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.111.tgz#02aadeee4b3c5b7630bde4464c6cd7a01a5e6d3e"
-  integrity sha512-FdT6D/k+YC1gNyS2/1Maz7Pw0lapuUG6fJ4G2Vr+Om+eTyapio53rki38QYUPWQ7jZ3GBrB2z/l0ut3mbYpD9w==
+"@automatons/parser@^1.2.112":
+  version "1.2.112"
+  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.112.tgz#b6bf7fd0eb5bdfdb18ebf6762294ce1eceb80a86"
+  integrity sha512-RoMrq1WU6zYh31uMDtHurAKg171MvkPqym312pkx6TkqVPoj4WpJ1JuCQeCl0pFirbg8d+r09r14oirCJj6qNg==
   dependencies:
-    "@automatons/tools" "^2.2.74"
+    "@automatons/tools" "^2.2.80"
     change-case "^5.4.4"
 
-"@automatons/tools@^2.2.67", "@automatons/tools@^2.2.74":
-  version "2.2.80"
-  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.80.tgz#0e1fca5ea0925bdcf9ebd96d6d95d05ddfca265c"
-  integrity sha512-Z/RsRgas+5fBJJL69xov6jgbSQi9Ic2qzfMbBdxtscRxY63O2yj5iCd6GnSjEpvClc+h5C36E2ILu0SDl7Tayw==
+"@automatons/tools@^2.2.67", "@automatons/tools@^2.2.80":
+  version "2.2.81"
+  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.81.tgz#07f560cb5d7d0ebe55b4a957738420a7fb15f18c"
+  integrity sha512-jPr4Se/tXBxszhLCqM02nmo9iNqYUTU5qTSmunjSXW/bu1JlTHUZU9SW3OvBpwDiQ/CR4TnPh0/c+8uuXl4ccA==
   dependencies:
-    js-yaml "^5.6.1"
+    js-yaml "^5.6.2"
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.26.2", "@babel/code-frame@^7.29.7":
   version "7.29.7"
@@ -3098,10 +3098,10 @@ js-yaml@^4.1.0:
   dependencies:
     argparse "^2.0.1"
 
-js-yaml@^5.6.1:
-  version "5.6.1"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.1.tgz#9e6607e8d61fbcb0a4570a57972ec15cdf16d3ae"
-  integrity sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==
+js-yaml@^5.6.2:
+  version "5.6.2"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.2.tgz#eb10649a999799cf8564de745dbf0e15165c8bda"
+  integrity sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==
   dependencies:
     argparse "^3.0.3"
 
